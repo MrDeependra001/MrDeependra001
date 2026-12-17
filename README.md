@@ -1,6 +1,6 @@
 ## Hi, I'm Deependra Singh 👋
 
-**SharePoint Framework (SPFx) & Frontend Developer**  
+**SharePoint Framework (SPFx) Developer**  
 🏢 STL Digital | Vedanta Cairn Oil & Gas  
 📧 [70003750@cairnindia.com](mailto:70003750@cairnindia.com)
 
